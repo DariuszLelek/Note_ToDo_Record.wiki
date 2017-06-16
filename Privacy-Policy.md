@@ -5,7 +5,7 @@ This document is the main privacy policy for Note ToDo Record Application. This 
 
 ## No Collection of Personal Information
 
-This application does not gather any of your personal information. Under no circumstances I do not download or make copies of your recordings or any other information provided during using application. All data entered while using this application is cleared when user after uninstall.
+This application does not gather any of your personal information. Under no circumstances I do not download or make copies of your recordings or any other information provided during using application. All data entered by user during using this application along with all recordings made are stored on the user device and are not available for me or any third parties.
 
 ## Permissions
 
